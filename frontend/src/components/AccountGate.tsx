@@ -49,12 +49,14 @@ export function AccountGate({children}:{children:ReactNode}) {
    }
    void checkAccount();
    const expired=()=>{setRequired(true);setSigned(false);setError('Session expired. Sign in again.');};
+   const deleted=()=>{sessionStorage.removeItem('cartpilot-token');setSigned(false);setRequired(true);setSignup(false);setRecoveringEmail(false);setError('');setSuccess('Your account and merchant workspace have been permanently deleted.');};
    const openLogin=()=>setRequired(true);
    const signOut=()=>{void logout();};
    window.addEventListener('cartpilot-open-login',openLogin);
    window.addEventListener('cartpilot-session-expired',expired);
    window.addEventListener('cartpilot-sign-out',signOut);
-   return()=>{active=false;controller.abort();window.removeEventListener('cartpilot-session-expired',expired);window.removeEventListener('cartpilot-open-login',openLogin);window.removeEventListener('cartpilot-sign-out',signOut);};
+   window.addEventListener('cartpilot-account-deleted',deleted);
+   return()=>{active=false;controller.abort();window.removeEventListener('cartpilot-session-expired',expired);window.removeEventListener('cartpilot-open-login',openLogin);window.removeEventListener('cartpilot-sign-out',signOut);window.removeEventListener('cartpilot-account-deleted',deleted);};
  },[enabled,checkAttempt]);
  async function submit(e:FormEvent<HTMLFormElement>){e.preventDefault();accountCheck.current?.abort();setBusy(true);setError('');setSuccess('');setConnectionFailed(false);const f=new FormData(e.currentTarget);try{if(recoveringEmail){const result=await request<{message:string}>('/api/v1/auth/recover-email',undefined,{store_name:f.get('store_name'),password:f.get('password'),new_email:f.get('new_email')});setSuccess(result.message);setRecoveringEmail(false);}else{const r=await request<{token:string}>(`/api/v1/auth/${signup?'signup':'login'}`,undefined,{email:f.get('email'),password:f.get('password'),...(signup?{name:f.get('name'),store_name:f.get('store_name')}:{})});sessionStorage.setItem('cartpilot-token',r.token);setSigned(true);}}catch(e){setError(e instanceof Error?e.message:'Request failed.');}finally{setBusy(false);}}
  if(!required||signed)return <>{!signed&&<div className="account-banner"><span>Merchant accounts unlock product editing, sales import and stock alerts.</span><button className="btn secondary" onClick={()=>setRequired(true)}>Sign in / Create account</button></div>}{signed&&error&&<div className="account-session-error" role="alert">{error}</div>}{children}</>;

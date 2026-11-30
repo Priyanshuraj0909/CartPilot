@@ -5,6 +5,8 @@ from app.api.deps import get_database_session
 from app.main import app
 from app.core.config import settings
 from app.models.account import AccountSession
+from app.models.account import Account
+from app.models.merchant import Merchant
 from app.models.product import Product
 
 @pytest.fixture
@@ -76,3 +78,41 @@ async def test_new_store_five_products_analysis(account_client):
     plan=await c.post('/api/v1/orchestrate',headers=h,json={'merchant_id':mid,'goal':'balanced_growth'})
     assert plan.status_code==200,plan.text
     assert plan.json()['products_analyzed']==5
+
+async def test_account_deletion_requires_password_and_exact_confirmation(account_client):
+    c,session=account_client
+    headers,data=await signup(c)
+    merchant_id=data['user']['merchant_id']
+    account_id=data['user']['id']
+    bad_password=await c.request('DELETE','/api/v1/auth/account',headers=headers,json={
+        'password':'not the correct password','confirmation':'DELETE',
+    })
+    assert bad_password.status_code==401
+    invalid_confirmation=await c.request('DELETE','/api/v1/auth/account',headers=headers,json={
+        'password':'correct horse battery staple','confirmation':'delete',
+    })
+    assert invalid_confirmation.status_code==422
+    assert await session.get(Account,account_id) is not None
+    assert await session.get(Merchant,merchant_id) is not None
+
+async def test_account_deletion_removes_scoped_store_and_revokes_sessions(account_client):
+    c,session=account_client
+    headers,data=await signup(c)
+    merchant_id=data['user']['merchant_id']
+    account_id=data['user']['id']
+    product=await c.post('/api/v1/products',headers=headers,json={
+        'sku':'DELETE-ME','name':'Private product','category':'Test',
+        'cost_price':'10.00','selling_price':'20.00','quantity':4,
+    })
+    assert product.status_code==201
+    other_headers,other=await signup(c,'other@example.test')
+    response=await c.request('DELETE','/api/v1/auth/account',headers=headers,json={
+        'password':'correct horse battery staple','confirmation':'DELETE',
+    })
+    assert response.status_code==200,response.text
+    assert response.json()=={'deleted':True}
+    assert await session.get(Account,account_id) is None
+    assert await session.get(Merchant,merchant_id) is None
+    assert await session.get(Account,other['user']['id']) is not None
+    assert (await c.get('/api/v1/auth/me',headers=headers)).status_code==401
+    assert (await c.get('/api/v1/merchants',headers=other_headers)).status_code==200

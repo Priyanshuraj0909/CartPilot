@@ -1,5 +1,6 @@
 import { render,screen,fireEvent,waitFor } from '@testing-library/react';
 import { AccountGate } from '../src/components/AccountGate';
+import { AccountSettings } from '../src/pages/AccountSettings';
 import { Shell } from '../src/components/layout/Shell';
 import { StoreManagement } from '../src/components/StoreManagement';
 import { StoreProvider } from '../src/hooks/useStore';
@@ -62,6 +63,44 @@ it('shows a visible account entry point without exposing anonymous edit controls
  expect(screen.getByText('Manage your store')).toBeInTheDocument();
  expect(screen.getByRole('button',{name:'Sign in / Create account'})).toBeInTheDocument();
  expect(screen.queryByRole('button',{name:'Add product'})).not.toBeInTheDocument();
+});
+
+it('requires deliberate confirmation and signs out after account deletion',async()=>{
+ vi.stubEnv('VITE_REQUIRE_AUTH','true');sessionStorage.setItem('cartpilot-token','account-token');
+ const fetch=vi.fn(async(input:RequestInfo|URL)=>{
+  if(String(input).includes('/api/v1/auth/me'))return {ok:true,json:async()=>({id:1})} as Response;
+  if(String(input).includes('/api/v1/auth/account'))return {ok:true,json:async()=>({deleted:true})} as Response;
+  return {ok:true,json:async()=>[]} as Response;
+ });global.fetch=fetch;
+ render(<AccountGate><AccountSettings/></AccountGate>);
+ expect(await screen.findByRole('heading',{name:'Account settings'})).toBeVisible();
+ fireEvent.click(screen.getByRole('button',{name:'Delete account'}));
+ expect(screen.getByText(/This permanently deletes your store/)).toBeVisible();
+ fireEvent.click(screen.getByRole('button',{name:'Permanently delete account'}));
+ expect(fetch).toHaveBeenCalledTimes(1);
+ fireEvent.change(screen.getByLabelText('Current account password'),{target:{value:'correct horse battery staple'}});
+ fireEvent.change(screen.getByLabelText(/Type DELETE to confirm/),{target:{value:'DELETE'}});
+ fireEvent.click(screen.getByRole('button',{name:'Permanently delete account'}));
+ expect(await screen.findByRole('status')).toHaveTextContent('Your account and merchant workspace have been permanently deleted.');
+ expect(sessionStorage.getItem('cartpilot-token')).toBeNull();
+ expect(fetch).toHaveBeenCalledWith(expect.stringContaining('/api/v1/auth/account'),expect.objectContaining({method:'DELETE',headers:expect.objectContaining({Authorization:'Bearer account-token'})}));
+});
+
+it('keeps the account active when deletion is rejected',async()=>{
+ vi.stubEnv('VITE_REQUIRE_AUTH','true');sessionStorage.setItem('cartpilot-token','account-token');
+ global.fetch=vi.fn(async(input:RequestInfo|URL)=>{
+  if(String(input).includes('/api/v1/auth/me'))return {ok:true,json:async()=>({id:1})} as Response;
+  if(String(input).includes('/api/v1/auth/account'))return {ok:false,status:403,json:async()=>({detail:'Deletion unavailable.'})} as Response;
+  return {ok:true,json:async()=>[]} as Response;
+ });
+ render(<AccountGate><AccountSettings/></AccountGate>);
+ fireEvent.click(await screen.findByRole('button',{name:'Delete account'}));
+ fireEvent.change(screen.getByLabelText('Current account password'),{target:{value:'correct horse battery staple'}});
+ fireEvent.change(screen.getByLabelText(/Type DELETE to confirm/),{target:{value:'DELETE'}});
+ fireEvent.click(screen.getByRole('button',{name:'Permanently delete account'}));
+ expect(await screen.findByRole('alert')).toHaveTextContent('This request is not permitted for the selected merchant or deployment.');
+ expect(sessionStorage.getItem('cartpilot-token')).toBe('account-token');
+ expect(screen.getByRole('heading',{name:'Account settings'})).toBeVisible();
 });
 
 it('shows the sign-in form immediately even when the status API hangs',()=>{

@@ -5,6 +5,7 @@ import hashlib
 import hmac
 import secrets
 from datetime import datetime, timedelta, timezone
+from typing import Literal
 from fastapi import APIRouter, Depends, HTTPException, Request
 from pydantic import BaseModel, ConfigDict, Field, field_validator
 from sqlalchemy import select, delete, func
@@ -15,6 +16,7 @@ from app.core.config import settings
 from app.models.account import Account, AccountSession
 from app.models.merchant import Merchant
 from app.models.product import Product
+from app.models.agent_run import AgentRun
 from app.services.auth_limits import limit_auth_attempts
 
 router = APIRouter(prefix='/auth', tags=['Accounts'])
@@ -61,6 +63,11 @@ class EmailRecovery(BaseModel):
     @classmethod
     def normalize_new_email(cls, value: str) -> str:
         return Credentials.email_format(value)
+
+class AccountDeletion(BaseModel):
+    model_config = ConfigDict(extra='forbid')
+    password: str = Field(min_length=12, max_length=128)
+    confirmation: Literal['DELETE']
 
 class Identity(BaseModel):
     id: int
@@ -197,3 +204,33 @@ async def logout(request: Request, account: Account = Depends(current_account), 
     await session.execute(delete(AccountSession).where(AccountSession.token_hash==digest))
     await session.commit()
     return {'logged_out':True}
+
+@router.delete('/account', dependencies=[Depends(limit_auth_attempts)])
+async def delete_account(
+    body: AccountDeletion,
+    account: Account = Depends(current_account),
+    session: AsyncSession = Depends(get_database_session),
+):
+    """Permanently delete the signed-in account and its merchant-owned data."""
+    salt, expected = account.password_hash.split(':', 1)
+    actual = await asyncio.to_thread(hash_password, body.password, salt)
+    if not hmac.compare_digest(actual, expected):
+        raise HTTPException(401, 'The account password is incorrect.')
+
+    merchant = await session.get(Merchant, account.merchant_id)
+    if merchant is None:
+        raise HTTPException(409, 'The store could not be found. Contact support before retrying.')
+
+    # Agent runs have no database cascade; remove their scoped summaries before
+    # deleting the merchant so no account-associated history is retained.
+    try:
+        await session.execute(delete(AccountSession).where(AccountSession.account_id == account.id))
+        await session.execute(delete(AgentRun).where(AgentRun.merchant_id == merchant.id))
+        await session.delete(account)
+        await session.flush()
+        await session.delete(merchant)
+        await session.commit()
+    except Exception:
+        await session.rollback()
+        raise
+    return {'deleted': True}

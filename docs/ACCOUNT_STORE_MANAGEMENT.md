@@ -29,6 +29,23 @@ The dashboard top bar provides a **Sign out** action. It revokes the current ses
 server-side and returns to sign-in, so another merchant account can be used. HTTPS is
 required for hosted deployment.
 
+Account Settings is available from the sidebar and top-bar settings button. Its Danger
+zone permanently deletes the signed-in account and its merchant-owned catalog, orders,
+recommendations, agent summaries, commerce data and sessions. Deletion is available
+only to an authenticated session and requires the current password plus the exact
+`DELETE` confirmation. The server derives the account/store from the bearer session;
+clients cannot select a different account. The operation is committed as one database
+transaction, and a failure rolls it back. A successful deletion revokes all sessions
+and returns the browser to sign-in. This cannot be undone.
+
+Account deletion verification: backend account lifecycle tests cover successful scoped
+deletion, session revocation, preservation of a different merchant, wrong-password
+rejection and invalid confirmation. Frontend account tests cover the confirmation flow,
+session clearing, and a rejected request that leaves the account signed in. The
+frontend production build passes. Full verification on 1 December 2026: 740 backend
+tests passed and 5 were skipped; 183 frontend tests passed across 22 files; the
+TypeScript/Vite production build passed.
+
 Production action writes and Shopify routes remain blocked even for logged-in users.
 No supplier orders, Shopify writes, email provider, email verification or admin console
 was added. A forgotten CartPilot login email can be changed using the exact store name,
