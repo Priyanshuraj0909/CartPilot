@@ -1,0 +1,468 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+3 0 obj
+<< /Length 3797 >>
+stream
+1.000 1.000 1.000 rg 1.000 1.000 1.000 RG 0.0 0.0 595.0 842.0 re B
+0.060 0.430 0.370 rg 0.060 0.430 0.370 RG 0.0 832.0 595.0 10.0 re B
+BT 0.340 0.430 0.410 rg /F2 8.2 Tf 1 0 0 1 48.0 809.8 Tm (CARTPILOT  /  SIMPLE PROJECT GUIDE) Tj ET
+BT 0.340 0.430 0.410 rg /F1 8.0 Tf 1 0 0 1 48.0 26.0 Tm (Mentor presentation guide) Tj ET
+BT 0.340 0.430 0.410 rg /F1 8.0 Tf 1 0 0 1 499.0 26.0 Tm (Page 1 of 7) Tj ET
+BT 0.060 0.430 0.370 rg /F2 22.0 Tf 1 0 0 1 48.0 758.0 Tm (CartPilot) Tj ET
+BT 0.340 0.430 0.410 rg /F1 10.0 Tf 1 0 0 1 48.0 742.0 Tm (A simple project guide for your mentor) Tj ET
+BT 0.100 0.170 0.190 rg /F1 12.0 Tf 1 0 0 1 48.0 718.0 Tm (CartPilot is an e-commerce decision-support platform. It helps) Tj ET
+BT 0.100 0.170 0.190 rg /F1 12.0 Tf 1 0 0 1 48.0 700.8 Tm (merchants understand products, sales and inventory, then review clear) Tj ET
+BT 0.100 0.170 0.190 rg /F1 12.0 Tf 1 0 0 1 48.0 683.7 Tm (recommendations before actions happen. It also includes a buyer) Tj ET
+BT 0.100 0.170 0.190 rg /F1 12.0 Tf 1 0 0 1 48.0 666.5 Tm (storefront with guarded shopping-cart and test-checkout workflows.) Tj ET
+0.910 0.960 0.930 rg 0.910 0.960 0.930 RG 48.0 604.4 499.0 53.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.8 Tf 1 0 0 1 58.0 639.6 Tm (ONE-SENTENCE SUMMARY) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 58.0 626.6 Tm (CartPilot brings store signals together, lets specialist rule-based agents suggest) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 58.0 613.6 Tm (next steps, and keeps the merchant in control before changes happen.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 12.2 Tf 1 0 0 1 48.0 582.2 Tm (The problem it addresses) Tj ET
+BT 0.100 0.170 0.190 rg /F1 10.2 Tf 1 0 0 1 48.0 566.2 Tm (Price, stock, promotions and product information affect one another. For example, a) Tj ET
+BT 0.100 0.170 0.190 rg /F1 10.2 Tf 1 0 0 1 48.0 551.6 Tm (discount can increase demand when stock is already low. CartPilot coordinates those) Tj ET
+BT 0.100 0.170 0.190 rg /F1 10.2 Tf 1 0 0 1 48.0 537.0 Tm (decisions so the merchant can see the reason, risk and conflicts before acting.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 12.2 Tf 1 0 0 1 48.0 513.4 Tm (What makes the project useful) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 461.6 245.5 46.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.2 Tf 1 0 0 1 56.0 492.4 Tm (Explainable) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.6 Tf 1 0 0 1 56.0 479.0 Tm (Recommendations show their reasons and) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.6 Tf 1 0 0 1 56.0 468.0 Tm (signals.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 301.5 461.6 245.5 46.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.2 Tf 1 0 0 1 309.5 492.4 Tm (Merchant controlled) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.6 Tf 1 0 0 1 309.5 479.0 Tm (Review, approval and execution are) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.6 Tf 1 0 0 1 309.5 468.0 Tm (separate.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 409.6 245.5 46.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.2 Tf 1 0 0 1 56.0 440.4 Tm (Testable) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.6 Tf 1 0 0 1 56.0 427.0 Tm (Backend rules and frontend behavior) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.6 Tf 1 0 0 1 56.0 416.0 Tm (have tests.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 301.5 409.6 245.5 46.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.2 Tf 1 0 0 1 309.5 440.4 Tm (Honest scope) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.6 Tf 1 0 0 1 309.5 427.0 Tm (Local or simulated actions are not live) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.6 Tf 1 0 0 1 309.5 416.0 Tm (store changes.) Tj ET
+1.000 0.970 0.910 rg 1.000 0.970 0.910 RG 48.0 371.6 499.0 34.0 re B
+BT 0.650 0.340 0.100 rg /F1 9.2 Tf 1 0 0 1 56.0 390.4 Tm (Presentation note: use synthetic Four-product Demo data. The prepared Shopify demo is) Tj ET
+BT 0.650 0.340 0.100 rg /F1 9.2 Tf 1 0 0 1 56.0 378.4 Tm (mocked/read-only.) Tj ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 17 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 3 0 R >>
+endobj
+5 0 obj
+<< /Length 5119 >>
+stream
+1.000 1.000 1.000 rg 1.000 1.000 1.000 RG 0.0 0.0 595.0 842.0 re B
+0.060 0.430 0.370 rg 0.060 0.430 0.370 RG 0.0 832.0 595.0 10.0 re B
+BT 0.340 0.430 0.410 rg /F2 8.2 Tf 1 0 0 1 48.0 809.8 Tm (CARTPILOT  /  SIMPLE PROJECT GUIDE) Tj ET
+BT 0.340 0.430 0.410 rg /F1 8.0 Tf 1 0 0 1 48.0 26.0 Tm (Mentor presentation guide) Tj ET
+BT 0.340 0.430 0.410 rg /F1 8.0 Tf 1 0 0 1 499.0 26.0 Tm (Page 2 of 7) Tj ET
+BT 0.060 0.430 0.370 rg /F2 22.0 Tf 1 0 0 1 48.0 758.0 Tm (How the project works) Tj ET
+BT 0.340 0.430 0.410 rg /F1 10.0 Tf 1 0 0 1 48.0 742.0 Tm (Architecture and technologies) Tj ET
+BT 0.100 0.170 0.190 rg /F1 10.2 Tf 1 0 0 1 48.0 719.8 Tm (The dashboard and buyer storefront use a React and TypeScript frontend. The frontend calls) Tj ET
+BT 0.100 0.170 0.190 rg /F1 10.2 Tf 1 0 0 1 48.0 705.2 Tm (a Python FastAPI backend. The backend validates requests, checks account/store scope, reads) Tj ET
+BT 0.100 0.170 0.190 rg /F1 10.2 Tf 1 0 0 1 48.0 690.6 Tm (the database, runs business rules and returns structured results.) Tj ET
+0.910 0.960 0.930 rg 0.910 0.960 0.930 RG 48.0 655.2 71.5 27.0 re B
+BT 0.060 0.430 0.370 rg /F2 8.4 Tf 1 0 0 1 52.0 665.3 Tm (Store data) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 122.5 665.2 Tm (>) Tj ET
+0.910 0.960 0.930 rg 0.910 0.960 0.930 RG 133.5 655.2 71.5 27.0 re B
+BT 0.060 0.430 0.370 rg /F2 8.4 Tf 1 0 0 1 137.5 665.3 Tm (Signals) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 208.0 665.2 Tm (>) Tj ET
+0.910 0.960 0.930 rg 0.910 0.960 0.930 RG 219.0 655.2 71.5 27.0 re B
+BT 0.060 0.430 0.370 rg /F2 8.4 Tf 1 0 0 1 223.0 665.3 Tm (Specialists) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 293.5 665.2 Tm (>) Tj ET
+0.910 0.960 0.930 rg 0.910 0.960 0.930 RG 304.5 655.2 71.5 27.0 re B
+BT 0.060 0.430 0.370 rg /F2 8.4 Tf 1 0 0 1 308.5 665.3 Tm (Plan) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 379.0 665.2 Tm (>) Tj ET
+0.910 0.960 0.930 rg 0.910 0.960 0.930 RG 390.0 655.2 71.5 27.0 re B
+BT 0.060 0.430 0.370 rg /F2 8.4 Tf 1 0 0 1 394.0 665.3 Tm (Review) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 464.5 665.2 Tm (>) Tj ET
+0.910 0.960 0.930 rg 0.910 0.960 0.930 RG 475.5 655.2 71.5 27.0 re B
+BT 0.060 0.430 0.370 rg /F2 8.4 Tf 1 0 0 1 479.5 670.3 Tm (Action +) Tj ET
+BT 0.060 0.430 0.370 rg /F2 8.4 Tf 1 0 0 1 479.5 660.3 Tm (audit) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 50.0 638.2 Tm (-) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 638.4 Tm (SENSE: read products, prices, inventory and eligible sales.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 50.0 623.2 Tm (-) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 623.4 Tm (DECIDE: specialists analyze one problem each; the Master Orchestrator combines) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 610.4 Tm (results.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 50.0 595.7 Tm (-) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 595.9 Tm (REVIEW: the merchant sees recommendations, risk, conflicts and blocked work.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 50.0 580.7 Tm (-) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 580.9 Tm (ACT: eligible actions need approval, separate confirmation and a fresh data check.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 50.0 565.7 Tm (-) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 565.9 Tm (RECORD: outcomes are saved for later human review.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 12.2 Tf 1 0 0 1 48.0 543.5 Tm (Technology in plain language) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 515.7 499.0 22.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 523.7 Tm (React + TypeScript + Vite) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 523.9 Tm (Builds the browser dashboard and storefront.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 491.7 499.0 22.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 499.7 Tm (Python + FastAPI + Pydantic) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 499.9 Tm (Runs the API and validates incoming and outgoing data.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 467.7 499.0 22.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 475.7 Tm (SQLAlchemy + PostgreSQL) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 475.9 Tm (Reads and stores relational merchant data.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 443.7 499.0 22.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 451.7 Tm (Alembic) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 451.9 Tm (Applies versioned database schema changes.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 419.7 499.0 22.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 427.7 Tm (pytest + Vitest) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 427.9 Tm (Check backend logic and frontend behavior.) Tj ET
+BT 0.100 0.170 0.190 rg /F1 10.2 Tf 1 0 0 1 48.0 407.5 Tm (SQLite is used for isolated tests and the prepared demo. PostgreSQL is the deployment) Tj ET
+BT 0.100 0.170 0.190 rg /F1 10.2 Tf 1 0 0 1 48.0 393.0 Tm (database. Optional services do not replace the deterministic merchant rules.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 17 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 5707 >>
+stream
+1.000 1.000 1.000 rg 1.000 1.000 1.000 RG 0.0 0.0 595.0 842.0 re B
+0.060 0.430 0.370 rg 0.060 0.430 0.370 RG 0.0 832.0 595.0 10.0 re B
+BT 0.340 0.430 0.410 rg /F2 8.2 Tf 1 0 0 1 48.0 809.8 Tm (CARTPILOT  /  SIMPLE PROJECT GUIDE) Tj ET
+BT 0.340 0.430 0.410 rg /F1 8.0 Tf 1 0 0 1 48.0 26.0 Tm (Mentor presentation guide) Tj ET
+BT 0.340 0.430 0.410 rg /F1 8.0 Tf 1 0 0 1 499.0 26.0 Tm (Page 3 of 7) Tj ET
+BT 0.060 0.430 0.370 rg /F2 22.0 Tf 1 0 0 1 48.0 758.0 Tm (Merchant workspace) Tj ET
+BT 0.340 0.430 0.410 rg /F1 10.0 Tf 1 0 0 1 48.0 742.0 Tm (Pages and specialist functions) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 708.0 499.0 22.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 716.0 Tm (Dashboard) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 716.2 Tm (Workspace overview and navigation.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 684.0 499.0 22.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 692.0 Tm (Products) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 692.2 Tm (View/manage the local catalog; archive while retaining history.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 660.0 499.0 22.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 668.0 Tm (Inventory Controls) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 668.2 Tm (Review physical, reserved, unavailable and available stock.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 626.0 499.0 32.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 644.0 Tm (Sales & Insights) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 644.2 Tm (Import bounded CSV sales; see summaries and alerts. Import does not) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 632.2 Tm (reduce stock.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 602.0 499.0 22.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 610.0 Tm (Margin Analysis) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 610.2 Tm (Inspect recorded cost, selling price and margin information.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 578.0 499.0 22.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 586.0 Tm (AI Manager) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 586.2 Tm (Select a business goal and analyze the store.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 554.0 499.0 22.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 562.0 Tm (Recommendations / Approvals) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 562.2 Tm (Review proposals, approve/reject, then separately confirm execution.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 530.0 499.0 22.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 538.0 Tm (Action History) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 538.2 Tm (Inspect recorded outcomes and audit information.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 506.0 499.0 22.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 514.0 Tm (Growth Console) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 514.2 Tm (Manage buyer storefront policies and ranking controls.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 472.0 499.0 32.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 490.0 Tm (Integrations) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 490.2 Tm (Inspect integrations; Shopify import is read-only and) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 478.2 Tm (test/development gated.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 448.0 499.0 22.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 456.0 Tm (Account Settings) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 456.2 Tm (Manage access; permanent deletion needs password and typing DELETE.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 12.2 Tf 1 0 0 1 48.0 430.8 Tm (Four deterministic specialists) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 393.0 499.0 32.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 411.0 Tm (Pricing) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 411.2 Tm (Suggest holding or reviewing price based on demand, stock and cost.) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 399.2 Tm (Movement caps and cost floor apply.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 359.0 499.0 32.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 377.0 Tm (Restock) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 377.2 Tm (Estimate a bounded replenishment quantity from lead-time demand and) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 365.2 Tm (safety stock. It does not place an order.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 325.0 499.0 32.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 343.0 Tm (Promotion) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 343.2 Tm (Find possible slow/excess-stock discounts while checking stockout) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 331.2 Tm (risk and retained margin.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 291.0 499.0 32.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 309.0 Tm (Listing) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 309.2 Tm (Check title/description/category completeness and suggest factual) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 297.2 Tm (copy; missing facts need verification.) Tj ET
+1.000 0.970 0.910 rg 1.000 0.970 0.910 RG 48.0 255.0 499.0 34.0 re B
+BT 0.650 0.340 0.100 rg /F1 9.2 Tf 1 0 0 1 56.0 273.8 Tm (The word agent means a bounded specialist module with typed results. Merchant) Tj ET
+BT 0.650 0.340 0.100 rg /F1 9.2 Tf 1 0 0 1 56.0 261.8 Tm (specialists are not autonomous LLMs and cannot approve or execute work.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 17 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 5620 >>
+stream
+1.000 1.000 1.000 rg 1.000 1.000 1.000 RG 0.0 0.0 595.0 842.0 re B
+0.060 0.430 0.370 rg 0.060 0.430 0.370 RG 0.0 832.0 595.0 10.0 re B
+BT 0.340 0.430 0.410 rg /F2 8.2 Tf 1 0 0 1 48.0 809.8 Tm (CARTPILOT  /  SIMPLE PROJECT GUIDE) Tj ET
+BT 0.340 0.430 0.410 rg /F1 8.0 Tf 1 0 0 1 48.0 26.0 Tm (Mentor presentation guide) Tj ET
+BT 0.340 0.430 0.410 rg /F1 8.0 Tf 1 0 0 1 499.0 26.0 Tm (Page 4 of 7) Tj ET
+BT 0.060 0.430 0.370 rg /F2 22.0 Tf 1 0 0 1 48.0 758.0 Tm (Coordination and safe actions) Tj ET
+BT 0.340 0.430 0.410 rg /F1 10.0 Tf 1 0 0 1 48.0 742.0 Tm (How recommendations become reviewable work) Tj ET
+BT 0.100 0.170 0.190 rg /F1 10.2 Tf 1 0 0 1 48.0 719.8 Tm (The Master Orchestrator selects specialists for a merchant goal, collects their results and) Tj ET
+BT 0.100 0.170 0.190 rg /F1 10.2 Tf 1 0 0 1 48.0 705.2 Tm (creates one bounded priority queue. It also exposes conflicts, synergies, dependencies,) Tj ET
+BT 0.100 0.170 0.190 rg /F1 10.2 Tf 1 0 0 1 48.0 690.6 Tm (blocked actions and partial failures.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 636.2 245.5 46.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.2 Tf 1 0 0 1 56.0 667.0 Tm (Conflict) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.6 Tf 1 0 0 1 56.0 653.6 Tm (A base-price decrease can conflict with) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.6 Tf 1 0 0 1 56.0 642.6 Tm (a temporary discount.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 301.5 636.2 245.5 46.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.2 Tf 1 0 0 1 309.5 667.0 Tm (Safety) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.6 Tf 1 0 0 1 309.5 653.6 Tm (Low stock can block a recommendation) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.6 Tf 1 0 0 1 309.5 642.6 Tm (that may stimulate demand.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 584.2 245.5 46.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.2 Tf 1 0 0 1 56.0 615.0 Tm (Dependency) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.6 Tf 1 0 0 1 56.0 601.6 Tm (A factual listing review may need to) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.6 Tf 1 0 0 1 56.0 590.6 Tm (happen before a promotion.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 301.5 584.2 245.5 46.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.2 Tf 1 0 0 1 309.5 615.0 Tm (Priority vs risk) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.6 Tf 1 0 0 1 309.5 601.6 Tm (Priority means urgency; risk means) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.6 Tf 1 0 0 1 309.5 590.6 Tm (safety/uncertainty.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 12.2 Tf 1 0 0 1 48.0 565.0 Tm (Shared calculations) Tj ET
+0.910 0.960 0.930 rg 0.910 0.960 0.930 RG 48.0 506.2 499.0 53.0 re B
+BT 0.060 0.430 0.370 rg /F1 9.8 Tf 1 0 0 1 58.0 541.4 Tm (AVAILABLE STOCK = max\(0, physical - reserved - unavailable\)) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 58.0 528.4 Tm (SALES VELOCITY = eligible units sold / observation days \(default 14\)) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 58.0 515.4 Tm (COVERAGE = available stock / sales velocity) Tj ET
+BT 0.060 0.430 0.370 rg /F2 12.2 Tf 1 0 0 1 48.0 484.0 Tm (Guarded action path) Tj ET
+0.910 0.960 0.930 rg 0.910 0.960 0.930 RG 48.0 451.2 71.5 27.0 re B
+BT 0.060 0.430 0.370 rg /F2 8.4 Tf 1 0 0 1 52.0 461.3 Tm (Proposal) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 122.5 461.2 Tm (>) Tj ET
+0.910 0.960 0.930 rg 0.910 0.960 0.930 RG 133.5 451.2 71.5 27.0 re B
+BT 0.060 0.430 0.370 rg /F2 8.4 Tf 1 0 0 1 137.5 466.3 Tm (Policy) Tj ET
+BT 0.060 0.430 0.370 rg /F2 8.4 Tf 1 0 0 1 137.5 456.3 Tm (checks) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 208.0 461.2 Tm (>) Tj ET
+0.910 0.960 0.930 rg 0.910 0.960 0.930 RG 219.0 451.2 71.5 27.0 re B
+BT 0.060 0.430 0.370 rg /F2 8.4 Tf 1 0 0 1 223.0 466.3 Tm (Merchant) Tj ET
+BT 0.060 0.430 0.370 rg /F2 8.4 Tf 1 0 0 1 223.0 456.3 Tm (approval) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 293.5 461.2 Tm (>) Tj ET
+0.910 0.960 0.930 rg 0.910 0.960 0.930 RG 304.5 451.2 71.5 27.0 re B
+BT 0.060 0.430 0.370 rg /F2 8.4 Tf 1 0 0 1 308.5 461.3 Tm (Confirm) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 379.0 461.2 Tm (>) Tj ET
+0.910 0.960 0.930 rg 0.910 0.960 0.930 RG 390.0 451.2 71.5 27.0 re B
+BT 0.060 0.430 0.370 rg /F2 8.4 Tf 1 0 0 1 394.0 466.3 Tm (Fresh-state) Tj ET
+BT 0.060 0.430 0.370 rg /F2 8.4 Tf 1 0 0 1 394.0 456.3 Tm (check) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 464.5 461.2 Tm (>) Tj ET
+0.910 0.960 0.930 rg 0.910 0.960 0.930 RG 475.5 451.2 71.5 27.0 re B
+BT 0.060 0.430 0.370 rg /F2 8.4 Tf 1 0 0 1 479.5 461.3 Tm (Record) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 50.0 434.2 Tm (-) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 434.4 Tm (Analysis by itself changes nothing.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 50.0 419.2 Tm (-) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 419.4 Tm (Approval alone does not execute.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 50.0 404.2 Tm (-) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 404.4 Tm (Execution checks current data and policy again.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 50.0 389.2 Tm (-) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 389.4 Tm (Local price/listing actions may update CartPilot data after safeguards.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 50.0 374.2 Tm (-) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 374.4 Tm (Restock and promotion actions are simulations; none writes to Shopify.) Tj ET
+BT 0.100 0.170 0.190 rg /F1 10.2 Tf 1 0 0 1 48.0 357.0 Tm (Missing inventory or cost is treated as unknown, not as proof that an action is safe.) Tj ET
+BT 0.100 0.170 0.190 rg /F1 10.2 Tf 1 0 0 1 48.0 342.5 Tm (Confidence scores are heuristics, not calibrated probabilities.) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 17 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 3920 >>
+stream
+1.000 1.000 1.000 rg 1.000 1.000 1.000 RG 0.0 0.0 595.0 842.0 re B
+0.060 0.430 0.370 rg 0.060 0.430 0.370 RG 0.0 832.0 595.0 10.0 re B
+BT 0.340 0.430 0.410 rg /F2 8.2 Tf 1 0 0 1 48.0 809.8 Tm (CARTPILOT  /  SIMPLE PROJECT GUIDE) Tj ET
+BT 0.340 0.430 0.410 rg /F1 8.0 Tf 1 0 0 1 48.0 26.0 Tm (Mentor presentation guide) Tj ET
+BT 0.340 0.430 0.410 rg /F1 8.0 Tf 1 0 0 1 499.0 26.0 Tm (Page 5 of 7) Tj ET
+BT 0.060 0.430 0.370 rg /F2 22.0 Tf 1 0 0 1 48.0 758.0 Tm (Buyer storefront) Tj ET
+BT 0.340 0.430 0.410 rg /F1 10.0 Tf 1 0 0 1 48.0 742.0 Tm (Shopping, cart and test-payment functions) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 50.0 720.0 Tm (-) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 720.2 Tm (Product discovery ranks active products using category/text relevance and policy gates) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 707.2 Tm (such as budget, stock and blocked categories.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 50.0 692.5 Tm (-) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 692.7 Tm (Optional AI can extract search intent or add semantic matching. Local search is the) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 679.7 Tm (fallback. This is separate from merchant analysis.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 50.0 665.0 Tm (-) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 665.2 Tm (The server calculates cart prices and checks budget and store policies. Cart edits and) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 652.2 Tm (substitutions create a new draft requiring review again.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 50.0 637.5 Tm (-) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 637.7 Tm (Featured products can receive a transparent ranking boost after hard safety filters.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 50.0 622.5 Tm (-) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 622.7 Tm (Bounded saved conversations can help shoppers create or revise drafts. Chat cannot) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 609.7 Tm (authorize payment.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 50.0 595.0 Tm (-) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 595.2 Tm (Checkout is offline simulation or payment-provider test mode only. Test activity is) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 582.2 Tm (not merchant sales.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 50.0 567.5 Tm (-) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 567.7 Tm (Recovery, cancellation, refunds and returns use separate guarded steps, confirmation) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 554.7 Tm (and reconciliation.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 50.0 540.0 Tm (-) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 540.2 Tm (Commerce Studio manages growth rules and ranking comparisons. Co-purchase association) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 527.2 Tm (is not proof of causal revenue lift.) Tj ET
+0.910 0.960 0.930 rg 0.910 0.960 0.930 RG 48.0 454.5 499.0 66.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.8 Tf 1 0 0 1 58.0 502.7 Tm (SAFE DESCRIPTION) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 58.0 489.7 Tm (The buyer side helps shoppers discover products and build a reviewable cart. The) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 58.0 476.7 Tm (merchant side helps store owners analyze and govern operations. A shopper cart does) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 58.0 463.7 Tm (not grant permission to change the catalog.) Tj ET
+1.000 0.970 0.910 rg 1.000 0.970 0.910 RG 48.0 413.5 499.0 34.0 re B
+BT 0.650 0.340 0.100 rg /F1 9.2 Tf 1 0 0 1 56.0 432.3 Tm (Do not claim real charges, fulfillment, physical stock reservation, automatic model) Tj ET
+BT 0.650 0.340 0.100 rg /F1 9.2 Tf 1 0 0 1 56.0 420.3 Tm (retraining or live supplier operations.) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 17 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 5884 >>
+stream
+1.000 1.000 1.000 rg 1.000 1.000 1.000 RG 0.0 0.0 595.0 842.0 re B
+0.060 0.430 0.370 rg 0.060 0.430 0.370 RG 0.0 832.0 595.0 10.0 re B
+BT 0.340 0.430 0.410 rg /F2 8.2 Tf 1 0 0 1 48.0 809.8 Tm (CARTPILOT  /  SIMPLE PROJECT GUIDE) Tj ET
+BT 0.340 0.430 0.410 rg /F1 8.0 Tf 1 0 0 1 48.0 26.0 Tm (Mentor presentation guide) Tj ET
+BT 0.340 0.430 0.410 rg /F1 8.0 Tf 1 0 0 1 499.0 26.0 Tm (Page 6 of 7) Tj ET
+BT 0.060 0.430 0.370 rg /F2 22.0 Tf 1 0 0 1 48.0 758.0 Tm (Your seven-minute demo) Tj ET
+BT 0.340 0.430 0.410 rg /F1 10.0 Tf 1 0 0 1 48.0 742.0 Tm (Use synthetic Four-product Demo data) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 698.0 499.0 32.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 716.0 Tm (0:00) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 716.2 Tm (Dashboard. Say the data is synthetic and CartPilot coordinates) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 704.2 Tm (related store decisions.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 664.0 499.0 32.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 682.0 Tm (0:35) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 682.2 Tm (Open Wireless Mouse. 12 physical - 4 reserved = 8 available; demand) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 670.2 Tm (is about 5 units/day.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 630.0 499.0 32.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 648.0 Tm (1:05) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 648.2 Tm (Run pricing/restock. Restock estimate is 67 units; price review is) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 636.2 Tm (999.00 to 1048.95. Analysis changed nothing.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 596.0 499.0 32.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 614.0 Tm (1:55) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 614.2 Tm (Show Speaker promotion and Headphones listing. Speaker suggests a) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 602.2 Tm (margin-safe 10% discount; listing asks for verified facts.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 562.0 499.0 32.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 580.0 Tm (2:40) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 580.2 Tm (AI Manager, Balanced Growth. Run analysis; explain the priority) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 568.2 Tm (order and blocked work.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 528.0 499.0 32.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 546.0 Tm (3:55) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 546.2 Tm (Approvals. Approve an eligible action, then separately confirm) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 534.2 Tm (execution. It affects local demo data only.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 494.0 499.0 32.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 512.0 Tm (5:15) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 512.2 Tm (Optional: show documented blocked 50% policy example. Explain it) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 500.2 Tm (uses a backend test helper, not a UI entry.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 470.0 499.0 22.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 478.0 Tm (5:55) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 478.2 Tm (Action History. Point out the outcome and audit record.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 436.0 499.0 32.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 454.0 Tm (6:20) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 454.2 Tm (Optional Integrations screen. Say the Shopify demo is mocked/read-) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 442.2 Tm (only, not a live connection.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 12.2 Tf 1 0 0 1 48.0 418.8 Tm (Expected order) Tj ET
+0.910 0.960 0.930 rg 0.910 0.960 0.930 RG 48.0 373.0 499.0 40.0 re B
+BT 0.060 0.430 0.370 rg /F1 9.8 Tf 1 0 0 1 58.0 395.2 Tm (Mouse restock  ->  Headphones listing review  ->  Speaker promotion  ->  Mouse price) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 58.0 382.2 Tm (review) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 334.0 499.0 32.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 352.0 Tm (Wireless Mouse) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 352.2 Tm (67-unit restock estimate; 999.00 -> 1048.95 \(+5%\) review, with stock) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 340.2 Tm (risk shown.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 300.0 499.0 32.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 318.0 Tm (Speaker) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 318.2 Tm (1499.00 -> 1349.10 proposed 10% discount; a competing price change) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 306.2 Tm (is deferred.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 266.0 499.0 32.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 284.0 Tm (Headphones) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 284.2 Tm (Weak sales and missing description; verify facts before) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 272.2 Tm (inappropriate promotion.) Tj ET
+0.970 0.985 0.978 rg 0.840 0.890 0.860 RG 48.0 242.0 499.0 22.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.0 Tf 1 0 0 1 55.0 250.0 Tm (Keyboard) Tj ET
+BT 0.100 0.170 0.190 rg /F1 8.8 Tf 1 0 0 1 190.0 250.2 Tm (20 available and about 0.5 sales/day; no urgent action expected.) Tj ET
+1.000 0.970 0.910 rg 1.000 0.970 0.910 RG 48.0 206.0 499.0 34.0 re B
+BT 0.650 0.340 0.100 rg /F1 9.2 Tf 1 0 0 1 56.0 224.8 Tm (Exact local startup commands and fallback instructions are in DEMO_SCRIPT.md. Rehearse) Tj ET
+BT 0.650 0.340 0.100 rg /F1 9.2 Tf 1 0 0 1 56.0 212.8 Tm (with a fresh disposable demo database.) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 17 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 5042 >>
+stream
+1.000 1.000 1.000 rg 1.000 1.000 1.000 RG 0.0 0.0 595.0 842.0 re B
+0.060 0.430 0.370 rg 0.060 0.430 0.370 RG 0.0 832.0 595.0 10.0 re B
+BT 0.340 0.430 0.410 rg /F2 8.2 Tf 1 0 0 1 48.0 809.8 Tm (CARTPILOT  /  SIMPLE PROJECT GUIDE) Tj ET
+BT 0.340 0.430 0.410 rg /F1 8.0 Tf 1 0 0 1 48.0 26.0 Tm (Mentor presentation guide) Tj ET
+BT 0.340 0.430 0.410 rg /F1 8.0 Tf 1 0 0 1 499.0 26.0 Tm (Page 7 of 7) Tj ET
+BT 0.060 0.430 0.370 rg /F2 22.0 Tf 1 0 0 1 48.0 758.0 Tm (Mentor questions and checklist) Tj ET
+BT 0.340 0.430 0.410 rg /F1 10.0 Tf 1 0 0 1 48.0 742.0 Tm (Explain scope clearly) Tj ET
+BT 0.060 0.430 0.370 rg /F2 9.8 Tf 1 0 0 1 48.0 720.2 Tm (What is the main contribution?) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.2 Tf 1 0 0 1 56.0 707.8 Tm (Coordination: separate specialist rules become one explainable plan with conflicts,) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.2 Tf 1 0 0 1 56.0 695.8 Tm (priorities, dependencies and blocked work.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 9.8 Tf 1 0 0 1 48.0 680.2 Tm (Why call them agents?) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.2 Tf 1 0 0 1 56.0 667.8 Tm (They are independent specialist modules with bounded responsibilities and structured) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.2 Tf 1 0 0 1 56.0 655.8 Tm (outputs. They are deterministic.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 9.8 Tf 1 0 0 1 48.0 640.2 Tm (Does it automatically manage a live store?) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.2 Tf 1 0 0 1 56.0 627.8 Tm (No. It is a guarded decision-support MVP. Shopify is read-only; some actions are local) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.2 Tf 1 0 0 1 56.0 615.8 Tm (and others simulated.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 9.8 Tf 1 0 0 1 48.0 600.2 Tm (What does confidence mean?) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.2 Tf 1 0 0 1 56.0 587.8 Tm (A bounded heuristic based on available data; not a calibrated probability.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 9.8 Tf 1 0 0 1 48.0 572.2 Tm (How are changes protected?) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.2 Tf 1 0 0 1 56.0 559.8 Tm (Typed proposal, scope and policy checks, merchant approval, separate confirmation,) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.2 Tf 1 0 0 1 56.0 547.8 Tm (fresh-state validation and audit.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 9.8 Tf 1 0 0 1 48.0 532.2 Tm (Biggest limitation?) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.2 Tf 1 0 0 1 56.0 519.8 Tm (No live supplier ordering, Shopify writes, fulfillment or real payment operations; broad) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.2 Tf 1 0 0 1 56.0 507.8 Tm (production validation remains future work.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 12.2 Tf 1 0 0 1 48.0 486.8 Tm (Verified locally) Tj ET
+BT 0.100 0.170 0.190 rg /F1 10.2 Tf 1 0 0 1 48.0 470.8 Tm (740 backend tests passed, 5 skipped; 183 frontend tests passed; the TypeScript/Vite) Tj ET
+BT 0.100 0.170 0.190 rg /F1 10.2 Tf 1 0 0 1 48.0 456.2 Tm (production build passed \(1 December 2026\). These results verify local project checks, not) Tj ET
+BT 0.100 0.170 0.190 rg /F1 10.2 Tf 1 0 0 1 48.0 441.6 Tm (hosted production readiness.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 12.2 Tf 1 0 0 1 48.0 418.0 Tm (Before presenting) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 50.0 402.2 Tm (-) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 402.4 Tm (Rehearse once at the same screen size you will use.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 50.0 387.2 Tm (-) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 387.4 Tm (Keep the local demo primary; test the hosted link separately.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 50.0 372.2 Tm (-) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 372.4 Tm (Keep screenshots/evidence available offline.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 50.0 357.2 Tm (-) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 357.4 Tm (Do not show .env, tokens, passwords or private customer data.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 50.0 342.2 Tm (-) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 342.4 Tm (Do not actually delete the demo account.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 50.0 327.2 Tm (-) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 327.4 Tm (Complete student/team names, guide, institution and any report/PPT requirements.) Tj ET
+BT 0.060 0.430 0.370 rg /F2 10.0 Tf 1 0 0 1 50.0 312.2 Tm (-) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 62.0 312.4 Tm (Call synthetic data, mocked integrations and simulated actions by their correct names.) Tj ET
+0.910 0.960 0.930 rg 0.910 0.960 0.930 RG 48.0 239.2 499.0 66.0 re B
+BT 0.060 0.430 0.370 rg /F2 9.8 Tf 1 0 0 1 58.0 287.4 Tm (CLOSING SENTENCE) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 58.0 274.4 Tm (CartPilot demonstrates explainable coordination of e-commerce recommendations with) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 58.0 261.4 Tm (application safeguards and human review. Its verified scope is a synthetic/demo) Tj ET
+BT 0.100 0.170 0.190 rg /F1 9.8 Tf 1 0 0 1 58.0 248.4 Tm (decision-support system, not autonomous live store management.) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 17 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R] /Count 7 >>
+endobj
+18 0 obj
+<< /Type /Catalog /Pages 17 0 R >>
+endobj
+xref
+0 19
+0000000000 65535 f 
+0000000015 00000 n 
+0000000112 00000 n 
+0000000214 00000 n 
+0000004063 00000 n 
+0000004200 00000 n 
+0000009371 00000 n 
+0000009508 00000 n 
+0000015267 00000 n 
+0000015404 00000 n 
+0000021076 00000 n 
+0000021214 00000 n 
+0000025187 00000 n 
+0000025326 00000 n 
+0000031263 00000 n 
+0000031402 00000 n 
+0000036497 00000 n 
+0000036636 00000 n 
+0000036734 00000 n 
+trailer
+<< /Size 19 /Root 18 0 R >>
+startxref
+36785
+%%EOF
