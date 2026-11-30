@@ -22,7 +22,7 @@ class Settings(BaseSettings):
     PORT: int = Field(8000, ge=1, le=65535)
     CORS_ORIGINS: Union[List[str], str] = [
         "http://localhost:5173",
-        "http://127.0.0.1:5173",
+        "http://127.0.0.1:5173"
     ]
 
     DATABASE_URL: str = Field(default="", repr=False)
