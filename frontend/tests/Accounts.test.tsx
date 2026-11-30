@@ -1,5 +1,6 @@
 import { render,screen,fireEvent,waitFor } from '@testing-library/react';
 import { AccountGate } from '../src/components/AccountGate';
+import { Shell } from '../src/components/layout/Shell';
 import { StoreManagement } from '../src/components/StoreManagement';
 import { StoreProvider } from '../src/hooks/useStore';
 import { vi,it,expect,afterEach } from 'vitest';
@@ -22,16 +23,37 @@ it('labels signup fields and lets merchants reveal their password',async()=>{
  expect(screen.getByRole('heading',{name:'Start your next chapter.'})).toBeInTheDocument();
 });
 it('signs in and revokes the session on logout',async()=>{
- vi.stubEnv('VITE_REQUIRE_AUTH','true');
- global.fetch=vi.fn().mockResolvedValueOnce({ok:true,json:async()=>({token:'opaque-test-token'})}).mockResolvedValueOnce({ok:true,json:async()=>({logged_out:true})});
- render(<AccountGate><p>Private workspace</p></AccountGate>);
- fireEvent.change(await screen.findByLabelText('Email'),{target:{value:'owner@example.test'}});
- fireEvent.change(screen.getByLabelText('Password'),{target:{value:'correct horse battery staple'}});
- fireEvent.click(screen.getByRole('button',{name:'Sign in'}));
- expect(await screen.findByText('Private workspace')).toBeInTheDocument();
+ vi.stubEnv('VITE_REQUIRE_AUTH','true');sessionStorage.setItem('cartpilot-token','opaque-test-token');
+ const fetch=vi.fn(async(input:RequestInfo|URL)=>{
+  const path=String(input);
+  if(path.includes('/api/v1/auth/me'))return {ok:true,json:async()=>({id:1})} as Response;
+  if(path.includes('/api/v1/auth/logout'))return {ok:true,json:async()=>({logged_out:true})} as Response;
+  if(path.includes('/api/v1/health/detailed'))return {ok:true,json:async()=>({status:'ok'})} as Response;
+  if(path.includes('/api/v1/merchants'))return {ok:true,json:async()=>[]} as Response;
+  return {ok:true,json:async()=>[]} as Response;
+ });
+ global.fetch=fetch;
+ render(<AccountGate><StoreProvider><Shell path="/dashboard" navigate={vi.fn()}><p>Private workspace</p></Shell></StoreProvider></AccountGate>);
+ expect(await screen.findByRole('button',{name:'Sign out'})).toBeVisible();
  fireEvent.click(screen.getByRole('button',{name:'Sign out'}));
  await waitFor(()=>expect(sessionStorage.getItem('cartpilot-token')).toBeNull());
- expect(await screen.findByRole('button',{name:'Sign in'})).toBeInTheDocument();
+ expect(await screen.findByRole('heading',{name:'Welcome back.'})).toBeVisible();
+ expect(fetch).toHaveBeenCalledWith(expect.stringContaining('/api/v1/auth/logout'),expect.objectContaining({method:'POST',headers:expect.objectContaining({Authorization:'Bearer opaque-test-token'})}));
+});
+it('keeps the merchant signed in when session revocation fails',async()=>{
+ vi.stubEnv('VITE_REQUIRE_AUTH','true');sessionStorage.setItem('cartpilot-token','opaque-test-token');
+ global.fetch=vi.fn(async(input:RequestInfo|URL)=>{
+  const path=String(input);
+  if(path.includes('/api/v1/auth/me'))return {ok:true,json:async()=>({id:1})} as Response;
+  if(path.includes('/api/v1/auth/logout'))throw new TypeError('Network error');
+  if(path.includes('/api/v1/health/detailed'))return {ok:true,json:async()=>({status:'ok'})} as Response;
+  return {ok:true,json:async()=>[]} as Response;
+ });
+ render(<AccountGate><StoreProvider><Shell path="/dashboard" navigate={vi.fn()}><p>Private workspace</p></Shell></StoreProvider></AccountGate>);
+ fireEvent.click(await screen.findByRole('button',{name:'Sign out'}));
+ expect(await screen.findByRole('alert')).toHaveTextContent('Unable to reach CartPilot.');
+ expect(sessionStorage.getItem('cartpilot-token')).toBe('opaque-test-token');
+ expect(screen.getByText('Private workspace')).toBeVisible();
 });
 it('shows a visible account entry point without exposing anonymous edit controls',async()=>{
  global.fetch=vi.fn().mockResolvedValue({ok:true,json:async()=>[]});

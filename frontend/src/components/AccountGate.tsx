@@ -7,6 +7,16 @@ export function AccountGate({children}:{children:ReactNode}) {
  const accountCheck=useRef<AbortController | null>(null);
  const [showPassword,setShowPassword]=useState(false);
  const [connectionFailed,setConnectionFailed]=useState(false),[checking,setChecking]=useState(false),[checkAttempt,setCheckAttempt]=useState(0);
+ const logoutPending=useRef(false);
+ async function logout(){
+   if(logoutPending.current)return;
+   logoutPending.current=true;setBusy(true);setError('');
+   try{
+     await request('/api/v1/auth/logout',undefined,{});
+     sessionStorage.removeItem('cartpilot-token');setSigned(false);setRequired(true);setSignup(false);setRecoveringEmail(false);setError('');
+   }catch(e){setError(e instanceof Error?e.message:'Logout failed.');}
+   finally{logoutPending.current=false;setBusy(false);}
+ }
  useEffect(()=>{
    let active=true;
    const controller=new AbortController();
@@ -40,13 +50,14 @@ export function AccountGate({children}:{children:ReactNode}) {
    void checkAccount();
    const expired=()=>{setRequired(true);setSigned(false);setError('Session expired. Sign in again.');};
    const openLogin=()=>setRequired(true);
+   const signOut=()=>{void logout();};
    window.addEventListener('cartpilot-open-login',openLogin);
    window.addEventListener('cartpilot-session-expired',expired);
-   return()=>{active=false;controller.abort();window.removeEventListener('cartpilot-session-expired',expired);window.removeEventListener('cartpilot-open-login',openLogin);};
+   window.addEventListener('cartpilot-sign-out',signOut);
+   return()=>{active=false;controller.abort();window.removeEventListener('cartpilot-session-expired',expired);window.removeEventListener('cartpilot-open-login',openLogin);window.removeEventListener('cartpilot-sign-out',signOut);};
  },[enabled,checkAttempt]);
  async function submit(e:FormEvent<HTMLFormElement>){e.preventDefault();accountCheck.current?.abort();setBusy(true);setError('');setSuccess('');setConnectionFailed(false);const f=new FormData(e.currentTarget);try{if(recoveringEmail){const result=await request<{message:string}>('/api/v1/auth/recover-email',undefined,{store_name:f.get('store_name'),password:f.get('password'),new_email:f.get('new_email')});setSuccess(result.message);setRecoveringEmail(false);}else{const r=await request<{token:string}>(`/api/v1/auth/${signup?'signup':'login'}`,undefined,{email:f.get('email'),password:f.get('password'),...(signup?{name:f.get('name'),store_name:f.get('store_name')}:{})});sessionStorage.setItem('cartpilot-token',r.token);setSigned(true);}}catch(e){setError(e instanceof Error?e.message:'Request failed.');}finally{setBusy(false);}}
- async function logout(){try{await request('/api/v1/auth/logout',undefined,{});sessionStorage.removeItem('cartpilot-token');setSigned(false);}catch(e){setError(e instanceof Error?e.message:'Logout failed.');}}
- if(!required||signed)return <>{!signed&&<div className="account-banner"><span>Merchant accounts unlock product editing, sales import and stock alerts.</span><button className="btn secondary" onClick={()=>setRequired(true)}>Sign in / Create account</button></div>}{signed&&<div className="card"><button className="btn secondary" onClick={logout}>Sign out</button>{error&&<p role="alert">{error}</p>}</div>}{children}</>;
+ if(!required||signed)return <>{!signed&&<div className="account-banner"><span>Merchant accounts unlock product editing, sales import and stock alerts.</span><button className="btn secondary" onClick={()=>setRequired(true)}>Sign in / Create account</button></div>}{signed&&error&&<div className="account-session-error" role="alert">{error}</div>}{children}</>;
  return <main className="auth-page">
    <section className="auth-story" aria-label="About CartPilot">
      <div className="auth-brand"><span className="auth-brand-mark"><Compass size={28}/></span><span>CartPilot<small>INTELLIGENT COMMERCE</small></span></div>

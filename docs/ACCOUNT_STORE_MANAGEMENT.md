@@ -25,7 +25,9 @@ Production always requires authentication. For authenticated local development s
 backend REQUIRE_AUTH=true and frontend VITE_REQUIRE_AUTH=true, then restart/rebuild.
 Anonymous seeded demos remain supported only in development/test by default. The
 frontend stores the session token in sessionStorage and sends Authorization headers.
-Logout revokes the session server-side. HTTPS is required for hosted deployment.
+The dashboard top bar provides a **Sign out** action. It revokes the current session
+server-side and returns to sign-in, so another merchant account can be used. HTTPS is
+required for hosted deployment.
 
 Production action writes and Shopify routes remain blocked even for logged-in users.
 No supplier orders, Shopify writes, email provider, email verification or admin console
